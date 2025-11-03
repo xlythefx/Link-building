@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feature Digital - Link Building AI Agent Tool</title>
+    <meta name="description" content="Automate your link building campaigns with intelligent AI. Build high-quality backlinks automatically at scale. AI-powered outreach by Feature Digital LTD." />
+    <meta name="author" content="Feature Digital LTD" />
+
+    <meta property="og:title" content="Feature Digital - Link Building AI Agent" />
+    <meta property="og:description" content="Automate your link building campaigns with intelligent AI" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/placeholder.svg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@featuredigital" />
+    <meta name="twitter:image" content="/placeholder.svg" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Fallback for routing issues
+      if (window.location.pathname !== '/' && !window.location.pathname.startsWith('/assets/')) {
+        // Check if the current path is a valid route
+        const validRoutes = ['/', '/sheets', '/content-writing'];
+        if (!validRoutes.includes(window.location.pathname)) {
+          // Redirect to home if invalid route
+          window.location.replace('/');
+        }
+      }
+    </script>
+  </body>
+</html>
